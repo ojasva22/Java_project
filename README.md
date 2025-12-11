@@ -2,6 +2,13 @@
 
 A complete Java 17 desktop billing system built with Swing UI and H2 database.
 
+## Advance Concepts
+- **Database Integration**
+- **Object Oriented Programming**
+- **Swing UI Integration**
+- **Maven**
+- **PreparedStatement**
+
 ## Features
 
 - **Customer Management**: Add, edit, and view customers with mobile number lookup
